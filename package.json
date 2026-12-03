@@ -1,0 +1,14 @@
+{
+  "name": "glose",
+  "version": "1.0.0",
+  "description": "Glose - application RAG (React + Express + LangChain.js + ChromaDB + Ollama)",
+  "scripts": {
+    "test": "npm test --prefix backend && npm test --prefix frontend",
+    "install:all": "npm install && npm install --prefix backend && npm install --prefix frontend",
+    "dev": "concurrently -k -n chroma,api,web -c yellow,blue,magenta \"npm run chroma --prefix backend\" \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\""
+  },
+  "private": true,
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}

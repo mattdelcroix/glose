@@ -1,0 +1,17 @@
+# Dépendances
+node_modules/
+
+# Secrets : ne jamais commiter les clés API
+.env
+.env.*
+!.env.example
+
+# Données locales (vecteurs ChromaDB, registre, conversations)
+backend/data/
+
+# Build
+frontend/dist/
+
+# Divers
+.DS_Store
+*.log

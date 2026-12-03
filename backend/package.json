@@ -1,0 +1,37 @@
+{
+  "name": "glose-backend",
+  "version": "1.0.0",
+  "description": "Glose - API RAG (Express + LangChain.js + ChromaDB + Ollama)",
+  "main": "src/server.js",
+  "scripts": {
+    "test": "vitest run",
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "chroma": "chroma run --path ./data/chroma --port 8000",
+    "test:watch": "vitest"
+  },
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@huggingface/transformers": "^3.8.1",
+    "@langchain/community": "^1.1.29",
+    "@langchain/core": "^1.5.1",
+    "@langchain/textsplitters": "^1.0.2",
+    "chromadb": "^3.5.0",
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^5.3.0",
+    "multer": "^2.5.0",
+    "ollama": "^0.6.4",
+    "pdfjs-dist": "^6.5.438"
+  },
+  "devDependencies": {
+    "supertest": "^7.3.2",
+    "vitest": "^5.1.2"
+  },
+  "allowScripts": {
+    "onnxruntime-node@1.21.0": true,
+    "sharp@0.34.5": true,
+    "protobufjs@7.6.6": true
+  }
+}
